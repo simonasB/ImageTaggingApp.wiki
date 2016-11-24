@@ -8,6 +8,7 @@ Similar to ReSharper standards except some settings described below.
 * Array and object initializer
 Other
 Empty braces formatting
+
 ### Line Breaks and Wrapping
 * Place "else" on new line - false
 * Place "while" on new line - false
