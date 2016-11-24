@@ -14,5 +14,6 @@ Empty braces formatting
 * Place "while" on new line - false
 * Place "catch" on new line - false
 * Place "finally" on new line - false
+
 ## Naming Conventions
 Following [naming guidelines](https://msdn.microsoft.com/en-us/library/ms229002.aspx) section from the Microsoft Framework Design Guidelines. In addition, private instance members on classes should be named preceded by an underscore (e.g. "_name").
