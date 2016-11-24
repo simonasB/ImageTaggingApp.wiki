@@ -2,13 +2,13 @@
 Similar to ReSharper standards except some settings described below.
 ### Braces Layout
 * Type and namespace declaration - at end of line (K&R style).
-* Method declaration
-* Anonymous method declaration
-* Block udner "case" label
-* Array and object initializer
-Other
-Empty braces formatting
+* Method declaration - at end of line (K&R style)
+* Anonymous method declaration - at end of line (K&R style)
+* Block udner "case" label - at end of line (K&R style)
+* Array and object initializer - at end of line (K&R style)
+* Other - at end of line (K&R style)
 
+##Empty braces formatting
 ### Line Breaks and Wrapping
 * Place "else" on new line - false
 * Place "while" on new line - false
